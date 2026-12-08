@@ -1,4 +1,4 @@
-# Hi, I'm Ibrahim 👋
+# Hi, I'm İbrahim 👋
 
 Statistics graduate from Dokuz Eylül University (2026), interested in **Data Analytics, Business Intelligence, Junior Data Science and Analytics Engineering**. I enjoy turning raw data into reliable analysis, useful models and clear business decisions.
 
@@ -17,13 +17,13 @@ Statistics graduate from Dokuz Eylül University (2026), interested in **Data An
 ## Tech stack
 
 **Programming & Data**
-`Python` `R` `SQL` `Pandas` `NumPy`
+`Python` `R` `Pandas` `NumPy`
 
 **Analytics & Visualization**
 `Excel` `Streamlit` `Matplotlib` `Seaborn`
 
 **Statistics & Machine Learning**
-`Hypothesis Testing` `A/B Testing` `Time Series` `Panel Data` `Scikit-learn` `XGBoost` `LightGBM` `CatBoost` `SHAP`
+`Hypothesis Testing` `Time Series` `Panel Data` `Scikit-learn` `XGBoost` `LightGBM` `CatBoost` `SHAP`
 
 ---
 
